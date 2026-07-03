@@ -57,7 +57,7 @@
                 // 3. Aplica a lógica se os dados existirem na URL
                 if (userPhone) {
                     blipClient.withAccount({
-                        name: userName || 'Usuário Anonimo',
+                        fullName: userName || 'Usuário Anonimo',
                         phoneNumber: userPhone,
                         extras: {
                             origem: "github_pages",
